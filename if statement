@@ -1,0 +1,72 @@
+'''name=input("Enter name:")
+if name=="Raju":
+    print("Hello Raju Good Morning")
+else:
+    print("Hello Guest Good Morning")
+    print("How are you!!!")
+
+# write a python program to find the biggest sum of three numbers
+a=int(input("Enter a:"))
+b=int(input("Enter b:"))
+c=int(input("Enter c:"))
+if a>b and a>c:
+    print("a is greater")
+elif b>a and b>c:
+    print("b is greater")
+else:
+    print("c is greater")
+
+a=int(input("Enter a:"))
+if a==0:
+      print("ZERO")
+elif a==1:
+      print("ONE")
+elif a==2:
+      print("TWO")
+elif a==3:
+      print("THREE")
+elif a==4:
+      print("FOUR")
+elif a==5:
+      print("FIVE")
+elif a==6:
+      print("SIX")
+elif a==7:
+      print("SEVEN")
+else:
+      print("EIGHT")
+
+
+for x in range(10):
+    print("Hello Bhai")
+
+for x in range(10):
+    print(x)
+
+    
+n=5
+for x in range(n):
+    if x%2==0:
+        print(x)
+
+for x in range(10,0,-1):
+    print(x)
+
+s=input("Enter a string\n")
+for ch in s:
+    print(ch,end =" ")
+
+for x in range(4):
+    for y in range(4):
+        print(y,end=" ")
+    print("")'''
+
+n=int(input("Enter number of rows"))
+for i in range(1,n+1):
+    print("7 " * i)
+    
+
+
+
+
+

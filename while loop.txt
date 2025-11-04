@@ -1,0 +1,65 @@
+x=1
+while x <= 10:
+    print(x)
+    x=x+1
+
+# Sum of n natural numbers using while loop
+n = int(input("Enter a positive integer: "))
+sum = 0
+i = 1
+
+while i <= n:
+   sum = sum+i
+   i = i+1
+
+print("Sum of the first", n, "natural numbers is:", sum)
+
+for i in range(10):
+    if i==8:
+        print("processing is enough..plz break")
+        break
+    print(i)
+
+
+cart=[10,20,600,60,70]
+for item in cart:
+    if item>500:
+        print("To place this order insurence must be required")
+        break
+    print(item)
+
+# write a python program of a student of five courses either student pass or fail
+
+courses=[30,40,50,70,60]
+for marks in courses:
+    if marks<50:
+        print("Student Failed in courses")
+        break
+    print(marks)
+
+for i in range(10):
+    if i%2==0:
+        continue
+    print(i)
+
+
+numbers=[10,20,0,5,0,50]
+for n in numbers:
+    if n==0:
+        print("Hey how we can divide with zero..just skip")
+        continue
+    print("100/{}={}".format(n,100/n))
+
+
+list=eval(input("Enter List:"))
+print(list)
+print(type(list))
+
+l=list(range(0,20,2))
+print(l)
+print(type(list))
+
+s="Learning Python is very very easy!!!"
+l=s.split()
+print(l)
+print(type(l))

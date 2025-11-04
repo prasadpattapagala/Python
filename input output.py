@@ -1,0 +1,8 @@
+a=int(input("Enter a value:"))
+print(a)
+str=input("Enter name:")
+print(str)
+a=float(input("Enter a value:"))
+print(a)
+b=bool(input("Enter a value:"))
+print(b)
